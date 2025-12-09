@@ -1,0 +1,126 @@
+main {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1a0028, #000);
+  color: #fff;
+  overflow: hidden;
+  animation: bgflow 6s infinite alternate ease-in-out;
+}
+
+
+@keyframes bgflow {
+  from { filter: hue-rotate(0deg); }
+  to   { filter: hue-rotate(40deg); }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #2b0040, #0c0014);
+  width: 400px;
+  height: 600px;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 20px;
+  box-shadow: 0 0 25px #ff00e6, 0 0 50px #9900ff;
+  border: 3px solid #ff00e6;
+}
+
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  font: bold 2.3rem "Poppins", sans-serif;
+  color: #ff00e6;
+  text-shadow: 
+      0 0 10px #ff00e6,
+      0 0 20px #ff00e6,
+      0 0 30px #9900ff;
+  border-bottom: solid 3px #ff00e6;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+
+.input {
+  display: flex;
+  width: 300px;
+  height: 50px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input input {
+  width: 200px;
+  height: 50px;
+  border-radius: 8px;
+  background: #1a0028;
+  border: 2px solid #ff00e6;
+  outline: none;
+  color: #ffb3ff;
+  font: bold 1.4rem "Poppins", sans-serif;
+  text-align: center;
+  box-shadow: 0 0 8px #ff00e6;
+  transition: 0.3s ease;
+}
+
+.input input:focus {
+  box-shadow: 0 0 15px #ff00e6, 0 0 30px #9900ff;
+  transform: scale(1.05);
+}
+
+.input label {
+  font: bold 1.4rem "Poppins", sans-serif;
+  color: #ff66f7;
+  text-shadow: 0 0 10px #ff00e6;
+}
+
+
+button {
+  width: 300px;
+  height: 45px;
+  font: bold 1.3rem "Poppins", sans-serif;
+  background: linear-gradient(90deg, #ff00e6, #9900ff);
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff00e6;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 
+      0 0 25px #ff00e6,
+      0 0 40px #9900ff,
+      0 0 70px #ff00e6;
+}
+
+
+.result {
+  display: flex;
+  margin-top: 20px;
+  align-items: center;
+  width: 300px;
+  height: 150px;
+  border-radius: 10px;
+  font: italic 1.4rem "Poppins", sans-serif;
+  background: rgba(0, 0, 0, 0.75);
+  border: 2px solid #ff00e6;
+  color: #ffb3ff;
+  padding: 20px;
+  box-shadow: 
+      0 0 20px #ff00e6,
+      inset 0 0 15px #9900ff;
+  user-select: none;
+  letter-spacing: 1px;
+  backdrop-filter: blur(6px);
+}
